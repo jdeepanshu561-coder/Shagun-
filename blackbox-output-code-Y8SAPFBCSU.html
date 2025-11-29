@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposal for Shagun</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f2; /* Light pink background */
+            color: #333;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #e91e63; /* Pink heading */
+            font-size: 3em;
+        }
+        p {
+            font-size: 1.5em;
+            margin: 20px 0;
+        }
+        .heart {
+            font-size: 5em;
+            color: red;
+        }
+        button {
+            background-color: #e91e63;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            cursor: pointer;
+            border-radius: 5px;
+            position: relative; /* Allows repositioning */
+        }
+        button:hover {
+            background-color: #c2185b;
+        }
+        #noButton {
+            transition: none; /* No smooth transitions for the dodge effect */
+        }
+    </style>
+</head>
+<body>
+    <h1>Will You Be My Girlfriend, Shagun?</h1>
+    <div class="heart">❤️</div>
+    <p>From the moment I met you, my world has been brighter. You're kind, funny, and absolutely amazing. I can't imagine my life without you.</p>
+    <p>Shagun, will you make me the happiest person ever by saying yes?</p>
+    <button onclick="alert('Yay! I love you!')">Yes! 💕</button>
+    <button id="noButton" onmouseover="moveButton()">Maybe Later 😊</button>
+
+    <script>
+        function moveButton() {
+            const button = document.getElementById('noButton');
+            const maxX = window.innerWidth - button.offsetWidth;
+            const maxY = window.innerHeight - button.offsetHeight;
+            const newX = Math.random() * maxX;
+            const newY = Math.random() * maxY;
+            button.style.left = newX + 'px';
+            button.style.top = newY + 'px';
+            button.style.position = 'absolute'; // Makes it move freely
+        }
+    </script>
+</body>
+</html>
